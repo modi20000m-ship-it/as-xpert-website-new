@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Datenschutzerklärung von AS-Xpert Autoteile in Berlin.">
+    <meta name="robots" content="index,follow">
+    <title>Datenschutz | AS-Xpert Autoteile</title>
+
+    <style>
+        :root {
+            --yellow: #eba505;
+            --yellow-dark: #b97e00;
+            --black: #0b0b0b;
+            --text: #1d1d1f;
+            --muted: #666;
+            --line: #e8e8e8;
+            --soft: #f7f7f7;
+            --white: #fff;
+            --max: 980px;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: var(--text);
+            background: var(--white);
+            line-height: 1.7;
+        }
+
+        a { color: inherit; text-decoration: none; }
+        a:focus-visible, button:focus-visible {
+            outline: 3px solid rgba(235,165,5,.35);
+            outline-offset: 3px;
+        }
+
+        .site-header {
+            background: var(--black);
+            border-bottom: 3px solid var(--yellow);
+        }
+
+        .header-inner {
+            max-width: 1180px;
+            margin: auto;
+            min-height: 78px;
+            padding: 12px 22px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .logo {
+            width: 138px;
+            max-height: 56px;
+            object-fit: contain;
+            display: block;
+        }
+
+        .back-link {
+            color: #fff;
+            font-size: 14px;
+            font-weight: 700;
+            transition: color .2s ease;
+        }
+
+        .back-link:hover { color: var(--yellow); }
+
+        .hero {
+            background: var(--black);
+            color: #fff;
+            text-align: center;
+            padding: 62px 22px 58px;
+        }
+
+        .hero-inner { max-width: 760px; margin: auto; }
+        .eyebrow {
+            display: inline-block;
+            color: var(--yellow);
+            text-transform: uppercase;
+            letter-spacing: 1.8px;
+            font-size: 12px;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-size: clamp(36px, 7vw, 58px);
+            line-height: 1.08;
+            margin-bottom: 14px;
+        }
+
+        h1 span { color: var(--yellow); }
+        .hero p { color: #cfcfcf; font-size: 16px; }
+
+        main { padding: 52px 20px 76px; }
+        .container { max-width: var(--max); margin: auto; }
+
+        .notice {
+            background: var(--soft);
+            border-left: 4px solid var(--yellow);
+            border-radius: 8px;
+            padding: 18px 20px;
+            margin-bottom: 28px;
+            color: #3f3f3f;
+        }
+
+        .notice strong { color: var(--black); }
+
+        .toc {
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 34px;
+        }
+
+        .toc-title {
+            font-size: 14px;
+            font-weight: 800;
+            color: var(--black);
+            margin-bottom: 12px;
+        }
+
+        .toc-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .toc a {
+            background: var(--soft);
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            padding: 7px 11px;
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        .toc a:hover { border-color: var(--yellow); color: var(--yellow-dark); }
+
+        .section {
+            padding: 28px 0;
+            border-bottom: 1px solid var(--line);
+            scroll-margin-top: 20px;
+        }
+
+        .section:last-of-type { border-bottom: 0; }
+
+        .section-number {
+            color: var(--yellow-dark);
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 1.3px;
+            text-transform: uppercase;
+            margin-bottom: 4px;
+        }
+
+        h2 {
+            color: var(--black);
+            font-size: 24px;
+            line-height: 1.3;
+            margin-bottom: 14px;
+        }
+
+        h3 {
+            color: var(--black);
+            font-size: 17px;
+            margin: 20px 0 7px;
+        }
+
+        p { margin-bottom: 12px; }
+        p:last-child { margin-bottom: 0; }
+
+        ul {
+            padding-left: 22px;
+            margin: 12px 0;
+        }
+
+        li { margin: 5px 0; }
+
+        .contact-card {
+            background: var(--black);
+            color: #eee;
+            border-left: 4px solid var(--yellow);
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 15px;
+        }
+
+        .contact-card strong { color: var(--yellow); }
+        .placeholder { color: var(--yellow); font-weight: 700; }
+
+        .rights {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+            margin-top: 14px;
+        }
+
+        .rights div {
+            background: var(--soft);
+            border: 1px solid var(--line);
+            border-left: 3px solid var(--yellow);
+            border-radius: 8px;
+            padding: 11px 13px;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .legal-link {
+            color: var(--yellow-dark);
+            font-weight: 700;
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+
+        .status {
+            margin-top: 34px;
+            background: var(--soft);
+            border-radius: 10px;
+            padding: 16px;
+            text-align: center;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .status strong { color: var(--black); }
+
+        .site-footer {
+            background: var(--black);
+            color: #fff;
+            border-top: 3px solid var(--yellow);
+        }
+
+        .footer-inner {
+            max-width: 1180px;
+            margin: auto;
+            padding: 24px 22px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .copyright { color: #bdbdbd; font-size: 14px; }
+        .copyright strong { color: var(--yellow); }
+
+        .footer-links {
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+            font-size: 14px;
+        }
+
+        .footer-links a:hover,
+        .footer-links .active { color: var(--yellow); }
+
+        @media (max-width: 700px) {
+            .hero { padding: 48px 18px; }
+            main { padding: 38px 16px 58px; }
+            .rights { grid-template-columns: 1fr; }
+            .footer-inner { justify-content: center; text-align: center; }
+            .footer-links { justify-content: center; }
+        }
+
+        @media (max-width: 460px) {
+            .logo { width: 115px; }
+            .back-link .desktop-text { display: none; }
+            h2 { font-size: 21px; }
+        }
+    </style>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="header-inner">
+        <a href="index.html" aria-label="AS-Xpert Startseite">
+            <img src="images/logo.png" alt="AS-Xpert Autoteile" class="logo">
+        </a>
+        <a href="index.html" class="back-link" aria-label="Zurück zur Startseite">
+            ← <span class="desktop-text">Zurück zur Startseite</span>
+        </a>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-inner">
+        <span class="eyebrow">AS-Xpert Autoteile</span>
+        <h1>Daten<span>schutz</span></h1>
+        <p>Informationen zum Datenschutz, zur Datenerfassung, zum Hosting und zu Ihren Rechten.</p>
+    </div>
+</section>
+
+<main>
+    <div class="container">
+
+        <nav class="toc" aria-label="Inhalt der Datenschutzerklärung">
+            <div class="toc-title">Schnellnavigation</div>
+            <div class="toc-links">
+                <a href="#ueberblick">Datenschutz auf einen Blick</a>
+                <a href="#hosting">Hosting</a>
+                <a href="#pflichtinformationen">Pflichtinformationen</a>
+                <a href="#datenerfassung">Datenerfassung</a>
+                <a href="#verschluesselung">SSL / TLS</a>
+            </div>
+        </nav>
+
+        <section class="section" id="ueberblick">
+            <div class="section-number">01 · Datenschutz auf einen Blick</div>
+            <h2>Datenschutz auf einen Blick</h2>
+
+            <h3>Allgemeine Hinweise</h3>
+            <p>Die folgenden Hinweise geben einen einfachen Überblick darüber, was mit Ihren personenbezogenen Daten passiert, wenn Sie diese Website besuchen. Personenbezogene Daten sind alle Daten, mit denen Sie persönlich identifiziert werden können. Ausführliche Informationen zum Thema Datenschutz entnehmen Sie unserer unter diesem Text aufgeführten Datenschutzerklärung.</p>
+
+            <h3>Datenerfassung auf dieser Website</h3>
+
+            <h3>Wer ist verantwortlich für die Datenerfassung auf dieser Website?</h3>
+            <p>Die Datenverarbeitung auf dieser Website erfolgt durch den Websitebetreiber. Dessen Kontaktdaten können Sie dem Abschnitt „Hinweis zur verantwortlichen Stelle“ in dieser Datenschutzerklärung entnehmen.</p>
+
+            <h3>Wie erfassen wir Ihre Daten?</h3>
+            <p>Ihre Daten werden zum einen dadurch erhoben, dass Sie uns diese mitteilen, z. B. über unser Kontakt-/Anfrageformular für Ersatzteile. Hierbei kann es sich unter anderem um Ihren Namen, Ihre Telefonnummer, Ihre E-Mail-Adresse, Fahrzeugdaten sowie – sofern von Ihnen hochgeladen – ein Foto Ihres Fahrzeugscheins handeln.</p>
+            <p>Andere Daten werden automatisch oder nach Ihrer Einwilligung beim Besuch der Website durch unser IT-System erfasst. Das sind vor allem technische Daten (z. B. Internetbrowser, Betriebssystem oder Uhrzeit des Seitenaufrufs).</p>
+
+            <h3>Wofür nutzen wir Ihre Daten?</h3>
+            <p>Ein Teil der Daten wird erhoben, um eine fehlerfreie Bereitstellung der Website zu gewährleisten. Andere Daten, insbesondere die über das Anfrageformular übermittelten Daten, werden zur Bearbeitung Ihrer Ersatzteilanfrage sowie zur Erstellung eines individuellen Angebots verwendet.</p>
+
+            <h3>Welche Rechte haben Sie bezüglich Ihrer Daten?</h3>
+            <p>Sie haben jederzeit das Recht, unentgeltlich Auskunft über Herkunft, Empfänger und Zweck Ihrer gespeicherten personenbezogenen Daten zu erhalten. Sie haben außerdem ein Recht, die Berichtigung, Sperrung oder Löschung dieser Daten zu verlangen. Hierzu sowie zu weiteren Fragen zum Thema Datenschutz können Sie sich jederzeit unter der im Impressum angegebenen Adresse an uns wenden. Des Weiteren steht Ihnen ein Beschwerderecht bei der zuständigen Aufsichtsbehörde zu.</p>
+        </section>
+
+        <section class="section" id="hosting">
+            <div class="section-number">02 · Hosting</div>
+            <h2>Hosting</h2>
+            <p>Diese Website wird extern gehostet. Die personenbezogenen Daten, die auf dieser Website erfasst werden, werden auf den Servern des Hosters gespeichert.</p>
+
+            <h3>GitHub Pages</h3>
+            <p>Diese Website wird über GitHub Pages bereitgestellt, ein Angebot der GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Beim Aufruf der Website erhebt GitHub automatisch Informationen (z. B. IP-Adresse, Zeitpunkt des Zugriffs, aufgerufene Seite) in sogenannten Server-Logfiles.</p>
+            <p>Der Einsatz erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Wir haben ein berechtigtes Interesse an einer möglichst zuverlässigen Darstellung unserer Website.</p>
+            <p>Da der Hoster seinen Sitz in den USA hat, kann es zu einer Datenübermittlung in ein Drittland kommen. GitHub ist unter dem EU-U.S. Data Privacy Framework zertifiziert, wodurch ein angemessenes Datenschutzniveau sichergestellt werden soll.</p>
+            <p>Weitere Informationen finden Sie in der Datenschutzerklärung von GitHub: <a class="legal-link" href="https://docs.github.com/de/site-policy/privacy-policies/github-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub Privacy Statement</a></p>
+        </section>
+
+        <section class="section" id="pflichtinformationen">
+            <div class="section-number">03 · Allgemeine Hinweise und Pflichtinformationen</div>
+            <h2>Allgemeine Hinweise und Pflichtinformationen</h2>
+
+            <h3>Datenschutz</h3>
+            <p>Die Betreiber dieser Seiten nehmen den Schutz Ihrer persönlichen Daten sehr ernst. Wir behandeln Ihre personenbezogenen Daten vertraulich und entsprechend den gesetzlichen Datenschutzvorschriften sowie dieser Datenschutzerklärung.</p>
+
+            <h3>Hinweis zur verantwortlichen Stelle</h3>
+            <p>Verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:</p>
+
+            <div class="contact-card">
+                <p><strong>AS-Xpert GmbH</strong><br>(AS-Xpert Autoteile)</p>
+                <p>Geschäftsführer: Hassan Abou Shoukeir</p>
+                <p>Mohriner Allee 30–36<br>12347 Berlin</p>
+                <p>Telefon: <a href="tel:+4917614114137">+49 176 141 141 37</a></p>
+                <p>E-Mail: <a href="mailto:info@as-xpertautoteile.de">info@as-xpertautoteile.de</a></p>
+            </div>
+
+            <p>Verantwortliche Stelle ist die natürliche oder juristische Person, die allein oder gemeinsam mit anderen über die Zwecke und Mittel der Verarbeitung von personenbezogenen Daten entscheidet.</p>
+
+            <h3>Speicherdauer</h3>
+            <p>Soweit innerhalb dieser Datenschutzerklärung keine speziellere Speicherdauer genannt wurde, verbleiben Ihre personenbezogenen Daten bei uns, bis der Zweck für die Datenverarbeitung entfällt (z. B. nach abgeschlossener Bearbeitung Ihrer Ersatzteilanfrage). Sofern gesetzliche Aufbewahrungsfristen bestehen (z. B. handels- oder steuerrechtliche Fristen), erfolgt die Löschung nach Ablauf dieser Fristen.</p>
+
+            <h3>Widerruf Ihrer Einwilligung zur Datenverarbeitung (Art. 7 Absatz 3 DSGVO)</h3>
+            <p>Viele Datenverarbeitungsvorgänge sind nur mit Ihrer ausdrücklichen Einwilligung möglich. Sie können eine bereits erteilte Einwilligung jederzeit widerrufen. Die Rechtmäßigkeit der bis zum Widerruf erfolgten Datenverarbeitung bleibt vom Widerruf unberührt.</p>
+
+            <h3>Widerspruchsrecht gegen die Datenerhebung in besonderen Fällen sowie gegen Direktwerbung (Art. 21 DSGVO)</h3>
+            <p>Wenn die Datenverarbeitung auf Grundlage von Art. 6 Abs. 1 lit. e oder f DSGVO erfolgt, haben Sie jederzeit das Recht, aus Gründen, die sich aus Ihrer besonderen Situation ergeben, gegen die Verarbeitung Ihrer personenbezogenen Daten Widerspruch einzulegen.</p>
+
+            <h3>Beschwerderecht bei der zuständigen Aufsichtsbehörde (Art. 77 DSGVO § 19 BDSG)</h3>
+            <p>Im Falle von Verstößen gegen die DSGVO steht den Betroffenen ein Beschwerderecht bei einer Aufsichtsbehörde zu. Zuständig ist die Berliner Beauftragte für Datenschutz und Informationsfreiheit:</p>
+            <div class="contact-card">
+                <p><strong>Berliner Beauftragte für Datenschutz und Informationsfreiheit</strong></p>
+                <p>Friedrichstr. 219<br>10969 Berlin</p>
+                <p><a href="https://www.datenschutz-berlin.de" target="_blank" rel="noopener noreferrer">www.datenschutz-berlin.de</a></p>
+            </div>
+
+            <h3>Recht auf Datenübertragbarkeit (Art. 20 DSGVO)</h3>
+            <p>Sie haben das Recht, Daten, die wir auf Grundlage Ihrer Einwilligung oder in Erfüllung eines Vertrags automatisiert verarbeiten, an sich oder an einen Dritten in einem gängigen, maschinenlesbaren Format aushändigen zu lassen.</p>
+
+            <h3>Auskunft, Berichtigung und Löschung (Art. 15 DSGVO, § 34 BDSG, Art. 17 DSGVO, § 35 BDSG, Art. 16 DSGVO, § 34 BDSG)</h3>
+            <p>Sie haben im Rahmen der geltenden gesetzlichen Bestimmungen jederzeit das Recht auf unentgeltliche Auskunft über Ihre gespeicherten personenbezogenen Daten, deren Herkunft und Empfänger und den Zweck der Datenverarbeitung sowie ggf. ein Recht auf Berichtigung oder Löschung dieser Daten. Hierzu sowie zu weiteren Fragen zum Thema personenbezogene Daten können Sie sich jederzeit unter der im Impressum angegebenen Adresse an uns wenden.</p>
+
+            <h3>Recht auf Einschränkung der Verarbeitung (Art. 18 DSGVO)</h3>
+            <p>Sie haben das Recht, die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten zu verlangen, sofern die gesetzlichen Voraussetzungen vorliegen. Hierzu können Sie sich jederzeit unter der im Impressum angegebenen Adresse an uns wenden.</p>
+        </section>
+
+        <section class="section" id="datenerfassung">
+            <div class="section-number">04 · Datenerfassung auf dieser Website</div>
+            <h2>Datenerfassung auf dieser Website</h2>
+
+            <h3>Kontakt-/Anfrageformular „Ersatzteil anfragen“</h3>
+            <p>Wenn Sie uns über unser Anfrageformular ein Ersatzteil anfragen, erheben wir dabei folgende Daten:</p>
+            <ul>
+                <li>Vor- und Nachname</li>
+                <li>Telefonnummer</li>
+                <li>E-Mail-Adresse</li>
+                <li>Fahrzeugmodell</li>
+                <li>benötigtes Ersatzteil</li>
+                <li>optional: ein Foto/Scan Ihres Fahrzeugscheins (zur Identifikation der Fahrzeugidentifikationsnummer/FIN)</li>
+                <li>optional: von Ihnen mitgeteilte Nachricht</li>
+            </ul>
+            <p>Diese Angaben werden ausschließlich zum Zweck der Bearbeitung Ihrer Anfrage, zur Ermittlung des passenden Ersatzteils und zur Erstellung eines individuellen Angebots verwendet. Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO, da die Anfrage der Anbahnung eines Kaufvertrags dient, sowie – soweit Sie den Fahrzeugschein hochladen – auf Grundlage Ihrer Einwilligung gemäß Art. 6 Abs. 1 lit. a DSGVO.</p>
+
+            <div class="notice">
+                <strong>Hinweis zum Fahrzeugschein-Upload:</strong> Der Fahrzeugschein kann personenbezogene Daten enthalten (z. B. Name und Anschrift des Halters). Der Upload erfolgt freiwillig und dient ausschließlich der zweifelsfreien Identifikation des passenden Ersatzteils anhand der Fahrzeugidentifikationsnummer (FIN). Diese Daten werden nicht an Dritte weitergegeben und nach Abschluss der Bearbeitung gelöscht, sofern keine gesetzlichen Aufbewahrungspflichten entgegenstehen.
+            </div>
+
+            <p>Die bei Nutzung des Formulars eingegebenen Daten verbleiben bei uns, bis Sie uns zur Löschung auffordern, Ihre Einwilligung zur Speicherung widerrufen oder der Zweck für die Datenspeicherung entfällt (z. B. nach abgeschlossener Bearbeitung Ihrer Anfrage). Zwingende gesetzliche Bestimmungen – insbesondere steuer- und handelsrechtliche Aufbewahrungsfristen – bleiben unberührt.</p>
+
+            <h3>Kontaktaufnahme per WhatsApp</h3>
+            <p>Auf unserer Website bieten wir Ihnen die Möglichkeit, über einen WhatsApp-Button direkt mit uns Kontakt aufzunehmen. Hierbei werden Sie zur WhatsApp-Anwendung des Anbieters WhatsApp Ireland Limited, 4 Grand Canal Square, Grand Canal Harbour, Dublin 2, Irland (bei Nutzern innerhalb der EU) weitergeleitet.</p>
+            <p>Bitte beachten Sie, dass WhatsApp ein Dienst des Unternehmens Meta Platforms, Inc. ist und personenbezogene Daten (z. B. Ihre Telefonnummer, Nachrichteninhalte, Metadaten) unter Umständen auch in die USA oder andere Drittländer übertragen werden können. Ein angemessenes Datenschutzniveau kann dabei nicht in allen Fällen garantiert werden.</p>
+            <p>Die Kontaktaufnahme über WhatsApp erfolgt freiwillig und auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Nähere Informationen zum Umgang mit Ihren Daten durch WhatsApp entnehmen Sie bitte der Datenschutzrichtlinie von WhatsApp: <a class="legal-link" href="https://www.whatsapp.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">WhatsApp Datenschutzrichtlinie</a></p>
+
+            <h3>Kontaktaufnahme per Telefon oder E-Mail</h3>
+            <p>Wenn Sie per Telefon oder E-Mail mit uns Kontakt aufnehmen, wird Ihre Anfrage inklusive aller daraus hervorgehenden personenbezogenen Daten (Name, Anfrage) zum Zwecke der Bearbeitung Ihres Anliegens bei uns gespeichert und verarbeitet. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter.</p>
+            <p>Die Verarbeitung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO, sofern Ihre Anfrage mit der Erfüllung eines Vertrags zusammenhängt oder zur Durchführung vorvertraglicher Maßnahmen erforderlich ist. In allen übrigen Fällen beruht die Verarbeitung auf unserem berechtigten Interesse an der effektiven Bearbeitung von Anfragen (Art. 6 Abs. 1 lit. f DSGVO) bzw. auf Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), sofern diese abgefragt wurde.</p>
+
+            <h3>Server-Log-Dateien</h3>
+            <p>Der Provider der Seiten erhebt und speichert automatisch Informationen in sogenannten Server-Log-Dateien, die Ihr Browser automatisch an uns übermittelt. Dies sind:</p>
+            <ul>
+                <li>Browsertyp und Browserversion</li>
+                <li>verwendetes Betriebssystem</li>
+                <li>Referrer URL</li>
+                <li>Hostname des zugreifenden Rechners</li>
+                <li>Uhrzeit der Serveranfrage</li>
+                <li>IP-Adresse</li>
+            </ul>
+            <p>Eine Zusammenführung dieser Daten mit anderen Datenquellen wird nicht vorgenommen. Die Erfassung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Der Websitebetreiber hat ein berechtigtes Interesse an der technisch fehlerfreien Darstellung und der Optimierung seiner Website.</p>
+        </section>
+
+        <section class="section" id="verschluesselung">
+            <div class="section-number">05 · SSL- bzw. TLS-Verschlüsselung</div>
+            <h2>SSL- bzw. TLS-Verschlüsselung</h2>
+            <p>Diese Seite nutzt aus Sicherheitsgründen und zum Schutz der Übertragung vertraulicher Inhalte, wie zum Beispiel Anfragen, die Sie an uns als Seitenbetreiber senden, eine SSL- bzw. TLS-Verschlüsselung. Eine verschlüsselte Verbindung erkennen Sie daran, dass die Adresszeile des Browsers von „http://“ auf „https://“ wechselt und an dem Schloss-Symbol in Ihrer Browserzeile.</p>
+            <p>Wenn die SSL- bzw. TLS-Verschlüsselung aktiviert ist, können die Daten, die Sie an uns übermitteln, nicht von Dritten mitgelesen werden.</p>
+        </section>
+
+        <div class="status">
+            <strong>Stand:</strong> 23.08.2026 · AS-Xpert Autoteile
+        </div>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div class="copyright">© 2026 <strong>AS-Xpert Autoteile</strong> </div>
+        <div class="footer-links">
+            <a href="index.html">Startseite</a>
+            <a href="impressum.html">Impressum</a>
+            <a href="datenschutz.html" class="active" aria-current="page">Datenschutz</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
